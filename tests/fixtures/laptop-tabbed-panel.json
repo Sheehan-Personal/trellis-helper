@@ -1,0 +1,960 @@
+{
+ "arrangement": {
+  "doc": {
+   "floating": [],
+   "hidden": [
+    {
+     "panel": {
+      "id": "w104",
+      "selected": "w104",
+      "tabbed": false,
+      "views": [
+       "w104"
+      ]
+     },
+     "restore": {
+      "tab": {
+       "panel": "w27"
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "w107",
+      "selected": "w107",
+      "tabbed": false,
+      "views": [
+       "w107"
+      ]
+     },
+     "restore": {
+      "floating": {
+       "rect": {
+        "h": 1,
+        "w": 0.4506269592476489,
+        "x": 0.0219435736677116,
+        "y": 0
+       },
+       "size": {
+        "h": 0.5573033707865168,
+        "w": 0.4506269592476489
+       }
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "w198",
+      "selected": "w198",
+      "tabbed": true,
+      "views": [
+       "w198"
+      ]
+     },
+     "restore": {
+      "docked": {
+       "beside": "w27",
+       "edge": "right",
+       "share": 0.48437550231616466
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "w83",
+      "selected": "w83",
+      "tabbed": false,
+      "views": [
+       "w83"
+      ]
+     },
+     "restore": {
+      "docked": {
+       "beside": "",
+       "edge": "left",
+       "share": 0.5530911400204612
+      }
+     }
+    }
+   ],
+   "root": {
+    "axis": "y",
+    "children": [
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w121",
+        "kind": "panel",
+        "selected": "w121",
+        "tabbed": true,
+        "views": [
+         "w121"
+        ]
+       },
+       {
+        "id": "w923",
+        "kind": "panel",
+        "selected": "w960",
+        "tabbed": true,
+        "views": [
+         "w923",
+         "w960"
+        ]
+       }
+      ],
+      "id": "split-1t8r0i",
+      "kind": "split",
+      "weights": [
+       0.48583403103800654,
+       0.5141659689619935
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w11913",
+        "kind": "panel",
+        "selected": "w11913",
+        "views": [
+         "w11913"
+        ]
+       },
+       {
+        "id": "w4454",
+        "kind": "panel",
+        "selected": "w4454",
+        "views": [
+         "w4454"
+        ]
+       }
+      ],
+      "id": "split-zcst74f",
+      "kind": "split",
+      "weights": [
+       0.6560865129743304,
+       0.3439134870256696
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w914",
+        "kind": "panel",
+        "selected": "w914",
+        "views": [
+         "w914"
+        ]
+       },
+       {
+        "id": "w4427",
+        "kind": "panel",
+        "selected": "w4427",
+        "views": [
+         "w4427"
+        ]
+       }
+      ],
+      "id": "split-1d7zsz",
+      "kind": "split",
+      "weights": [
+       0.6527099269211041,
+       0.3472900730788959
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w27",
+        "kind": "panel",
+        "selected": "w27",
+        "tabbed": true,
+        "views": [
+         "w27"
+        ]
+       },
+       {
+        "id": "w96",
+        "kind": "panel",
+        "selected": "w262",
+        "tabbed": true,
+        "views": [
+         "w96",
+         "w11453",
+         "w262"
+        ]
+       }
+      ],
+      "id": "split-fetdv2y",
+      "kind": "split",
+      "weights": [
+       0.5209786551339286,
+       0.4790213448660714
+      ]
+     },
+     {
+      "id": "w202",
+      "kind": "panel",
+      "selected": "w202",
+      "views": [
+       "w202"
+      ]
+     },
+     {
+      "id": "desktop",
+      "kind": "desktop"
+     }
+    ],
+    "id": "split-root",
+    "kind": "split",
+    "weights": [
+     0.19217976650066285,
+     0.18604105930619277,
+     0.17355885409991328,
+     0.18532944634867798,
+     0.19283298775671398,
+     0.07005788598783913
+    ]
+   }
+  },
+  "dockSpots": {
+   "w11453": {
+    "neighbourLeaves": [
+     "w27"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w27",
+      "edge": "right",
+      "share": 0.4851640973772321
+     }
+    }
+   },
+   "w11913": {
+    "neighbourLeaves": [
+     "w4454"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w4454",
+      "edge": "left",
+      "share": 0.6560865129743304
+     }
+    }
+   },
+   "w121": {
+    "neighbourLeaves": [
+     "w11917"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w11917",
+      "edge": "left",
+      "share": 0.5
+     }
+    }
+   },
+   "w202": {
+    "neighbourLeaves": [
+     "desktop"
+    ],
+    "target": {
+     "docked": {
+      "beside": "desktop",
+      "edge": "top",
+      "share": 0.7335096308595586
+     }
+    }
+   },
+   "w262": {
+    "neighbourLeaves": [
+     "w27"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w27",
+      "edge": "right",
+      "share": 0.4790213448660714
+     }
+    }
+   },
+   "w27": {
+    "neighbourLeaves": [
+     "w96"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w96",
+      "edge": "left",
+      "share": 0.5209786551339286
+     }
+    }
+   },
+   "w4427": {
+    "neighbourLeaves": [
+     "w914"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w914",
+      "edge": "right",
+      "share": 0.3472900730788959
+     }
+    }
+   },
+   "w4454": {
+    "neighbourLeaves": [
+     "w11913"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w11913",
+      "edge": "right",
+      "share": 0.3439134870256696
+     }
+    }
+   },
+   "w914": {
+    "neighbourLeaves": [
+     "w4427"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w4427",
+      "edge": "left",
+      "share": 0.6527099269211041
+     }
+    }
+   },
+   "w96": {
+    "neighbourLeaves": [
+     "w27"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w27",
+      "edge": "right",
+      "share": 0.4851640973772321
+     }
+    }
+   },
+   "w960": {
+    "neighbourLeaves": [
+     "w11917"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w11917",
+      "edge": "right",
+      "share": 0.5141659689619935
+     }
+    }
+   }
+  },
+  "floatSizes": {
+   "w121": {
+    "h": 1011,
+    "w": 1784
+   },
+   "w202": {
+    "h": 420,
+    "w": 744
+   },
+   "w262": {
+    "h": 744,
+    "w": 1012
+   },
+   "w27": {
+    "h": 473,
+    "w": 583
+   },
+   "w914": {
+    "h": 420,
+    "w": 1260
+   },
+   "w923": {
+    "h": 1167,
+    "w": 1113
+   },
+   "w960": {
+    "h": 1167,
+    "w": 1113
+   }
+  },
+  "framed": "w923",
+  "framings": {
+   "1": [
+    "w121"
+   ],
+   "2": [
+    "w4454"
+   ],
+   "3": [
+    "w4427"
+   ],
+   "4": [
+    "w27",
+    "w198"
+   ],
+   "5": [
+    "w83"
+   ],
+   "6": []
+  },
+  "owners": {
+   "w11453": "com.anthropic.claudefordesktop",
+   "w11913": "com.google.Chrome",
+   "w121": "app.zen-browser.zen",
+   "w202": "com.jetbrains.datagrip",
+   "w262": "com.apple.MobileSMS",
+   "w27": "md.obsidian",
+   "w4427": "com.googlecode.iterm2",
+   "w4454": "com.googlecode.iterm2",
+   "w914": "com.google.Chrome",
+   "w923": "com.google.Chrome",
+   "w96": "com.anysphere.sand",
+   "w960": "com.googlecode.iterm2"
+  }
+ },
+ "layout": {
+  "doc": {
+   "floating": [],
+   "hidden": [
+    {
+     "panel": {
+      "id": "s-3436070d-7287-4161-8e4a-fde8c4543817",
+      "selected": "s-3436070d-7287-4161-8e4a-fde8c4543817",
+      "tabbed": false,
+      "views": [
+       "s-3436070d-7287-4161-8e4a-fde8c4543817"
+      ]
+     },
+     "restore": {
+      "tab": {
+       "panel": "s-61bae9ce-46b0-499f-893b-a1201962ac92"
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "s-71e1b199-a458-4550-aa46-803932168473",
+      "selected": "s-71e1b199-a458-4550-aa46-803932168473",
+      "tabbed": false,
+      "views": [
+       "s-71e1b199-a458-4550-aa46-803932168473"
+      ]
+     },
+     "restore": {
+      "floating": {
+       "rect": {
+        "h": 1,
+        "w": 0.4506269592476489,
+        "x": 0.0219435736677116,
+        "y": 0
+       },
+       "size": {
+        "h": 0.5573033707865168,
+        "w": 0.4506269592476489
+       }
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "s-e4dc33b3-5df6-4fbc-a1d0-c5e4d3a6bffe",
+      "selected": "s-e4dc33b3-5df6-4fbc-a1d0-c5e4d3a6bffe",
+      "tabbed": true,
+      "views": [
+       "s-e4dc33b3-5df6-4fbc-a1d0-c5e4d3a6bffe"
+      ]
+     },
+     "restore": {
+      "docked": {
+       "beside": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+       "edge": "right",
+       "share": 0.48437550231616466
+      }
+     }
+    },
+    {
+     "panel": {
+      "id": "s-b6292e1a-38fb-4415-b19f-e473b262a767",
+      "selected": "s-b6292e1a-38fb-4415-b19f-e473b262a767",
+      "tabbed": false,
+      "views": [
+       "s-b6292e1a-38fb-4415-b19f-e473b262a767"
+      ]
+     },
+     "restore": {
+      "docked": {
+       "beside": "",
+       "edge": "left",
+       "share": 0.5530911400204612
+      }
+     }
+    }
+   ],
+   "root": {
+    "axis": "y",
+    "children": [
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5",
+        "kind": "panel",
+        "selected": "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5",
+        "tabbed": true,
+        "views": [
+         "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5"
+        ]
+       },
+       {
+        "id": "s-f37c1666-680d-420b-bbc8-187aed1c54a4",
+        "kind": "panel",
+        "selected": "s-be455f65-88b6-44fc-91a0-6c8b0d59de48",
+        "tabbed": true,
+        "views": [
+         "s-f37c1666-680d-420b-bbc8-187aed1c54a4",
+         "s-be455f65-88b6-44fc-91a0-6c8b0d59de48"
+        ]
+       }
+      ],
+      "id": "split-1t8r0i",
+      "kind": "split",
+      "weights": [
+       0.48583403103800654,
+       0.5141659689619935
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-4de9f07c-8c95-4744-afa5-81fb51b526b6",
+        "kind": "panel",
+        "selected": "s-4de9f07c-8c95-4744-afa5-81fb51b526b6",
+        "views": [
+         "s-4de9f07c-8c95-4744-afa5-81fb51b526b6"
+        ]
+       },
+       {
+        "id": "s-70c2a462-4e65-4e62-b48f-9efa64033829",
+        "kind": "panel",
+        "selected": "s-70c2a462-4e65-4e62-b48f-9efa64033829",
+        "views": [
+         "s-70c2a462-4e65-4e62-b48f-9efa64033829"
+        ]
+       }
+      ],
+      "id": "split-zcst74f",
+      "kind": "split",
+      "weights": [
+       0.6560865129743304,
+       0.3439134870256696
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-610d7621-42d1-4374-be52-372d09d797a4",
+        "kind": "panel",
+        "selected": "s-610d7621-42d1-4374-be52-372d09d797a4",
+        "views": [
+         "s-610d7621-42d1-4374-be52-372d09d797a4"
+        ]
+       },
+       {
+        "id": "s-8d206c04-44c5-47a5-acde-69d274c668b8",
+        "kind": "panel",
+        "selected": "s-8d206c04-44c5-47a5-acde-69d274c668b8",
+        "views": [
+         "s-8d206c04-44c5-47a5-acde-69d274c668b8"
+        ]
+       }
+      ],
+      "id": "split-1d7zsz",
+      "kind": "split",
+      "weights": [
+       0.6527099269211041,
+       0.3472900730788959
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+        "kind": "panel",
+        "selected": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+        "tabbed": true,
+        "views": [
+         "s-61bae9ce-46b0-499f-893b-a1201962ac92"
+        ]
+       },
+       {
+        "id": "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698",
+        "kind": "panel",
+        "selected": "s-4554e034-d5a4-4b29-a34c-11ab39c9faf0",
+        "tabbed": true,
+        "views": [
+         "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698",
+         "s-fbbafd45-fde5-4ca4-8a55-9320718b046c",
+         "s-4554e034-d5a4-4b29-a34c-11ab39c9faf0"
+        ]
+       }
+      ],
+      "id": "split-fetdv2y",
+      "kind": "split",
+      "weights": [
+       0.5209786551339286,
+       0.4790213448660714
+      ]
+     },
+     {
+      "id": "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a",
+      "kind": "panel",
+      "selected": "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a",
+      "views": [
+       "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a"
+      ]
+     },
+     {
+      "id": "desktop",
+      "kind": "desktop"
+     }
+    ],
+    "id": "split-root",
+    "kind": "split",
+    "weights": [
+     0.19217976650066285,
+     0.18604105930619277,
+     0.17355885409991328,
+     0.18532944634867798,
+     0.19283298775671398,
+     0.07005788598783913
+    ]
+   }
+  },
+  "dockSpots": {
+   "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a": {
+    "neighbourLeaves": [
+     "desktop"
+    ],
+    "target": {
+     "docked": {
+      "beside": "desktop",
+      "edge": "top",
+      "share": 0.7335096308595586
+     }
+    }
+   },
+   "s-4554e034-d5a4-4b29-a34c-11ab39c9faf0": {
+    "neighbourLeaves": [
+     "s-61bae9ce-46b0-499f-893b-a1201962ac92"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+      "edge": "right",
+      "share": 0.4790213448660714
+     }
+    }
+   },
+   "s-4de9f07c-8c95-4744-afa5-81fb51b526b6": {
+    "neighbourLeaves": [
+     "s-70c2a462-4e65-4e62-b48f-9efa64033829"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-70c2a462-4e65-4e62-b48f-9efa64033829",
+      "edge": "left",
+      "share": 0.6560865129743304
+     }
+    }
+   },
+   "s-610d7621-42d1-4374-be52-372d09d797a4": {
+    "neighbourLeaves": [
+     "s-8d206c04-44c5-47a5-acde-69d274c668b8"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-8d206c04-44c5-47a5-acde-69d274c668b8",
+      "edge": "left",
+      "share": 0.6527099269211041
+     }
+    }
+   },
+   "s-61bae9ce-46b0-499f-893b-a1201962ac92": {
+    "neighbourLeaves": [
+     "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698",
+      "edge": "left",
+      "share": 0.5209786551339286
+     }
+    }
+   },
+   "s-70c2a462-4e65-4e62-b48f-9efa64033829": {
+    "neighbourLeaves": [
+     "s-4de9f07c-8c95-4744-afa5-81fb51b526b6"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-4de9f07c-8c95-4744-afa5-81fb51b526b6",
+      "edge": "right",
+      "share": 0.3439134870256696
+     }
+    }
+   },
+   "s-8d206c04-44c5-47a5-acde-69d274c668b8": {
+    "neighbourLeaves": [
+     "s-610d7621-42d1-4374-be52-372d09d797a4"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-610d7621-42d1-4374-be52-372d09d797a4",
+      "edge": "right",
+      "share": 0.3472900730788959
+     }
+    }
+   },
+   "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698": {
+    "neighbourLeaves": [
+     "s-61bae9ce-46b0-499f-893b-a1201962ac92"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+      "edge": "right",
+      "share": 0.4851640973772321
+     }
+    }
+   },
+   "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5": {
+    "neighbourLeaves": [],
+    "target": {
+     "docked": {
+      "beside": "",
+      "edge": "left",
+      "share": 0.5
+     }
+    }
+   },
+   "s-be455f65-88b6-44fc-91a0-6c8b0d59de48": {
+    "neighbourLeaves": [],
+    "target": {
+     "docked": {
+      "beside": "",
+      "edge": "right",
+      "share": 0.5141659689619935
+     }
+    }
+   },
+   "s-fbbafd45-fde5-4ca4-8a55-9320718b046c": {
+    "neighbourLeaves": [
+     "s-61bae9ce-46b0-499f-893b-a1201962ac92"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+      "edge": "right",
+      "share": 0.4851640973772321
+     }
+    }
+   }
+  },
+  "floatSizes": {
+   "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a": {
+    "h": 420,
+    "w": 744
+   },
+   "s-4554e034-d5a4-4b29-a34c-11ab39c9faf0": {
+    "h": 744,
+    "w": 1012
+   },
+   "s-610d7621-42d1-4374-be52-372d09d797a4": {
+    "h": 420,
+    "w": 1260
+   },
+   "s-61bae9ce-46b0-499f-893b-a1201962ac92": {
+    "h": 473,
+    "w": 583
+   },
+   "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5": {
+    "h": 1011,
+    "w": 1784
+   },
+   "s-be455f65-88b6-44fc-91a0-6c8b0d59de48": {
+    "h": 1167,
+    "w": 1113
+   },
+   "s-f37c1666-680d-420b-bbc8-187aed1c54a4": {
+    "h": 1167,
+    "w": 1113
+   }
+  },
+  "framed": "s-f37c1666-680d-420b-bbc8-187aed1c54a4",
+  "framedLeaves": [
+   "s-f37c1666-680d-420b-bbc8-187aed1c54a4"
+  ],
+  "framings": {
+   "1": [
+    "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5"
+   ],
+   "2": [
+    "s-a606a590-0364-46ba-8c54-4425d1b70bb0",
+    "s-70c2a462-4e65-4e62-b48f-9efa64033829"
+   ],
+   "3": [
+    "s-e6999cef-f710-4ab3-afac-75ed2326c072",
+    "s-8d206c04-44c5-47a5-acde-69d274c668b8"
+   ],
+   "4": [
+    "s-61bae9ce-46b0-499f-893b-a1201962ac92",
+    "s-e4dc33b3-5df6-4fbc-a1d0-c5e4d3a6bffe"
+   ],
+   "5": [
+    "s-b6292e1a-38fb-4415-b19f-e473b262a767"
+   ],
+   "6": []
+  },
+  "seats": {
+   "s-00e06ca2-5b4c-45aa-8d93-766bc904db7a": {
+    "appName": "DataGrip",
+    "bundleID": "com.jetbrains.datagrip",
+    "imported": false,
+    "number": 202,
+    "pid": 719,
+    "placement": "docked"
+   },
+   "s-3436070d-7287-4161-8e4a-fde8c4543817": {
+    "appName": "",
+    "bundleID": "com.apple.iCal",
+    "imported": true,
+    "number": 104,
+    "placement": "hidden"
+   },
+   "s-4554e034-d5a4-4b29-a34c-11ab39c9faf0": {
+    "appName": "Messages",
+    "bundleID": "com.apple.MobileSMS",
+    "imported": false,
+    "number": 262,
+    "pid": 704,
+    "placement": "tab"
+   },
+   "s-4de9f07c-8c95-4744-afa5-81fb51b526b6": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "h786a17e4eeea64b2",
+    "imported": false,
+    "number": 11913,
+    "pid": 693,
+    "placement": "docked"
+   },
+   "s-610d7621-42d1-4374-be52-372d09d797a4": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "hfcb1c6b3a27e54ab",
+    "imported": false,
+    "number": 914,
+    "pid": 693,
+    "placement": "docked"
+   },
+   "s-61bae9ce-46b0-499f-893b-a1201962ac92": {
+    "appName": "Obsidian",
+    "bundleID": "md.obsidian",
+    "imported": false,
+    "number": 27,
+    "pid": 669,
+    "placement": "docked"
+   },
+   "s-70c2a462-4e65-4e62-b48f-9efa64033829": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 4454,
+    "pid": 675,
+    "placement": "docked"
+   },
+   "s-71e1b199-a458-4550-aa46-803932168473": {
+    "appName": "",
+    "bundleID": "com.tinyspeck.slackmacgap",
+    "imported": true,
+    "number": 107,
+    "placement": "hidden"
+   },
+   "s-8d206c04-44c5-47a5-acde-69d274c668b8": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 4427,
+    "pid": 675,
+    "placement": "docked"
+   },
+   "s-a17ae99d-e1f1-4f8a-9231-1f7ff8edd698": {
+    "appName": "Grok Bot",
+    "bundleID": "com.anysphere.sand",
+    "imported": false,
+    "number": 96,
+    "pid": 712,
+    "placement": "tab"
+   },
+   "s-b1855389-81f0-4435-b6c6-d78bd2c7ffe5": {
+    "appName": "Zen",
+    "bundleID": "app.zen-browser.zen",
+    "imported": false,
+    "number": 121,
+    "pid": 1116,
+    "placement": "docked"
+   },
+   "s-b6292e1a-38fb-4415-b19f-e473b262a767": {
+    "appName": "",
+    "bundleID": "com.microsoft.VSCode",
+    "imported": true,
+    "number": 83,
+    "placement": "hidden"
+   },
+   "s-be455f65-88b6-44fc-91a0-6c8b0d59de48": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 960,
+    "pid": 675,
+    "placement": "tab"
+   },
+   "s-e4dc33b3-5df6-4fbc-a1d0-c5e4d3a6bffe": {
+    "appName": "",
+    "bundleID": "com.apple.mail",
+    "imported": true,
+    "number": 198,
+    "placement": "hidden"
+   },
+   "s-f37c1666-680d-420b-bbc8-187aed1c54a4": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "h786a17e4eeea64b2",
+    "imported": false,
+    "number": 923,
+    "pid": 693,
+    "placement": "tab"
+   },
+   "s-fbbafd45-fde5-4ca4-8a55-9320718b046c": {
+    "appName": "Claude",
+    "bundleID": "com.anthropic.claudefordesktop",
+    "imported": false,
+    "number": 11453,
+    "pid": 61751,
+    "placement": "tab"
+   }
+  },
+  "version": 2,
+  "world": "37D8832A-2D66-02CA-B9F7-8F30A301B230|FEA46604-D8E8-4DCA-AE42-CF20D2741FD7"
+ }
+}

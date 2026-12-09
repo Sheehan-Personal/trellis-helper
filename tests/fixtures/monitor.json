@@ -1,0 +1,790 @@
+{
+ "arrangement": {
+  "doc": {
+   "floating": [
+    {
+     "panel": {
+      "id": "w202",
+      "selected": "w202",
+      "tabbed": false,
+      "views": [
+       "w202"
+      ]
+     },
+     "rect": {
+      "h": 0.21872340425531914,
+      "w": 0.6176470588235294,
+      "x": 0.12156862745098039,
+      "y": 0.7659574468085106
+     },
+     "size": {
+      "h": 0.2187234042553191,
+      "w": 0.6176470588235294
+     },
+     "z": 617
+    },
+    {
+     "panel": {
+      "id": "w10099",
+      "selected": "w10099",
+      "tabbed": false,
+      "views": [
+       "w10099"
+      ]
+     },
+     "rect": {
+      "h": 0.7,
+      "w": 0.4,
+      "x": 0.1,
+      "y": 0.05
+     },
+     "size": {
+      "h": 0.7,
+      "w": 0.4
+     },
+     "z": 616
+    },
+    {
+     "panel": {
+      "id": "w4424",
+      "selected": "w4424",
+      "tabbed": false,
+      "views": [
+       "w4424"
+      ]
+     },
+     "rect": {
+      "h": 1,
+      "w": 0.5274509803921569,
+      "x": 0.10588235294117647,
+      "y": 0
+     },
+     "size": {
+      "h": 0.7046808510638298,
+      "w": 0.5274509803921569
+     },
+     "z": 613
+    },
+    {
+     "panel": {
+      "id": "w8333",
+      "selected": "w8333",
+      "tabbed": false,
+      "views": [
+       "w8333"
+      ]
+     },
+     "rect": {
+      "h": 0.96,
+      "w": 0.4196078431372549,
+      "x": 0.09607843137254903,
+      "y": 0.02
+     },
+     "size": {
+      "h": 0.6900000000000002,
+      "w": 0.41960784313725497
+     },
+     "z": 619
+    },
+    {
+     "panel": {
+      "id": "w4451",
+      "selected": "w4451",
+      "tabbed": false,
+      "views": [
+       "w4451"
+      ]
+     },
+     "rect": {
+      "h": 1,
+      "w": 0.5730392156862745,
+      "x": 0.13725490196078433,
+      "y": 0
+     },
+     "size": {
+      "h": 0.7046808510638298,
+      "w": 0.5730392156862745
+     },
+     "z": 614
+    }
+   ],
+   "hidden": [],
+   "root": {
+    "axis": "y",
+    "children": [
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w121",
+        "kind": "panel",
+        "selected": "w121",
+        "views": [
+         "w121"
+        ]
+       },
+       {
+        "id": "w960",
+        "kind": "panel",
+        "selected": "w960",
+        "views": [
+         "w960"
+        ]
+       }
+      ],
+      "id": "split-v1",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w923",
+        "kind": "panel",
+        "selected": "w923",
+        "views": [
+         "w923"
+        ]
+       },
+       {
+        "id": "w4454",
+        "kind": "panel",
+        "selected": "w4454",
+        "views": [
+         "w4454"
+        ]
+       }
+      ],
+      "id": "split-v2",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "w914",
+        "kind": "panel",
+        "selected": "w914",
+        "views": [
+         "w914"
+        ]
+       },
+       {
+        "id": "w4427",
+        "kind": "panel",
+        "selected": "w4427",
+        "views": [
+         "w4427"
+        ]
+       }
+      ],
+      "id": "split-v3",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "id": "desktop",
+      "kind": "desktop"
+     }
+    ],
+    "id": "split-1ysj062",
+    "kind": "split",
+    "weights": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   }
+  },
+  "dockSpots": {
+   "w10099": {
+    "neighbourLeaves": [
+     "w4427"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w4427",
+      "edge": "top",
+      "share": 0.3333333333333333
+     }
+    }
+   },
+   "w121": {
+    "neighbourLeaves": [
+     "w960"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w960",
+      "edge": "left",
+      "share": 0.5495632358526397
+     }
+    }
+   },
+   "w4427": {
+    "neighbourLeaves": [
+     "w914"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w914",
+      "edge": "right",
+      "share": 0.2906862745098039
+     }
+    }
+   },
+   "w4454": {
+    "neighbourLeaves": [
+     "w923"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w923",
+      "edge": "right",
+      "share": 0.45043676414736045
+     }
+    }
+   },
+   "w914": {
+    "neighbourLeaves": [
+     "w4427"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w4427",
+      "edge": "left",
+      "share": 0.7093137254901961
+     }
+    }
+   },
+   "w923": {
+    "neighbourLeaves": [
+     "w4454"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w4454",
+      "edge": "left",
+      "share": 0.5495632358526397
+     }
+    }
+   },
+   "w960": {
+    "neighbourLeaves": [
+     "w121"
+    ],
+    "target": {
+     "docked": {
+      "beside": "w121",
+      "edge": "right",
+      "share": 0.45043676414736045
+     }
+    }
+   }
+  },
+  "floatSizes": {
+   "w10099": {
+    "h": 495,
+    "w": 858
+   },
+   "w202": {
+    "h": 420,
+    "w": 744
+   },
+   "w4424": {
+    "h": 420,
+    "w": 683
+   },
+   "w4451": {
+    "h": 420,
+    "w": 683
+   },
+   "w8333": {
+    "h": 828.0999999999999,
+    "w": 856
+   },
+   "w960": {
+    "h": 490,
+    "w": 650
+   }
+  },
+  "framed": "split-9p7cw1",
+  "framings": {
+   "1": [
+    "w121",
+    "w960"
+   ],
+   "2": [
+    "w923",
+    "w4454"
+   ],
+   "3": [
+    "w914",
+    "w4427"
+   ]
+  },
+  "owners": {
+   "w10099": "app.zen-browser.zen",
+   "w121": "app.zen-browser.zen",
+   "w202": "com.jetbrains.datagrip",
+   "w4424": "com.google.Chrome",
+   "w4427": "com.googlecode.iterm2",
+   "w4451": "com.google.Chrome",
+   "w4454": "com.googlecode.iterm2",
+   "w8333": "com.google.Chrome",
+   "w914": "com.google.Chrome",
+   "w923": "com.google.Chrome",
+   "w960": "com.googlecode.iterm2"
+  }
+ },
+ "layout": {
+  "doc": {
+   "floating": [
+    {
+     "panel": {
+      "id": "s-c5a25e79-3db8-4b66-a88b-27391c4f4a53",
+      "selected": "s-c5a25e79-3db8-4b66-a88b-27391c4f4a53",
+      "tabbed": false,
+      "views": [
+       "s-c5a25e79-3db8-4b66-a88b-27391c4f4a53"
+      ]
+     },
+     "rect": {
+      "h": 0.21872340425531914,
+      "w": 0.6176470588235294,
+      "x": 0.12156862745098039,
+      "y": 0.7659574468085106
+     },
+     "size": {
+      "h": 0.2187234042553191,
+      "w": 0.6176470588235294
+     },
+     "z": 617
+    },
+    {
+     "panel": {
+      "id": "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48",
+      "selected": "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48",
+      "tabbed": false,
+      "views": [
+       "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48"
+      ]
+     },
+     "rect": {
+      "h": 0.7,
+      "w": 0.4,
+      "x": 0.1,
+      "y": 0.05
+     },
+     "size": {
+      "h": 0.7,
+      "w": 0.4
+     },
+     "z": 616
+    },
+    {
+     "panel": {
+      "id": "s-de45ed4a-6d25-48b9-ba14-5fb77cf73e9d",
+      "selected": "s-de45ed4a-6d25-48b9-ba14-5fb77cf73e9d",
+      "tabbed": false,
+      "views": [
+       "s-de45ed4a-6d25-48b9-ba14-5fb77cf73e9d"
+      ]
+     },
+     "rect": {
+      "h": 1,
+      "w": 0.5274509803921569,
+      "x": 0.10588235294117647,
+      "y": 0
+     },
+     "size": {
+      "h": 0.7046808510638298,
+      "w": 0.5274509803921569
+     },
+     "z": 613
+    },
+    {
+     "panel": {
+      "id": "s-d456e2a0-ed23-4ee1-b039-a45059faa5e3",
+      "selected": "s-d456e2a0-ed23-4ee1-b039-a45059faa5e3",
+      "tabbed": false,
+      "views": [
+       "s-d456e2a0-ed23-4ee1-b039-a45059faa5e3"
+      ]
+     },
+     "rect": {
+      "h": 0.96,
+      "w": 0.4196078431372549,
+      "x": 0.09607843137254903,
+      "y": 0.02
+     },
+     "size": {
+      "h": 0.6900000000000002,
+      "w": 0.41960784313725497
+     },
+     "z": 619
+    },
+    {
+     "panel": {
+      "id": "s-bab3130a-3d73-4860-92fc-d45a1b7d939d",
+      "selected": "s-bab3130a-3d73-4860-92fc-d45a1b7d939d",
+      "tabbed": false,
+      "views": [
+       "s-bab3130a-3d73-4860-92fc-d45a1b7d939d"
+      ]
+     },
+     "rect": {
+      "h": 1,
+      "w": 0.5730392156862745,
+      "x": 0.13725490196078433,
+      "y": 0
+     },
+     "size": {
+      "h": 0.7046808510638298,
+      "w": 0.5730392156862745
+     },
+     "z": 614
+    }
+   ],
+   "hidden": [],
+   "root": {
+    "axis": "y",
+    "children": [
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-1488d169-0045-4743-9c4b-89b9e850eca5",
+        "kind": "panel",
+        "selected": "s-1488d169-0045-4743-9c4b-89b9e850eca5",
+        "views": [
+         "s-1488d169-0045-4743-9c4b-89b9e850eca5"
+        ]
+       },
+       {
+        "id": "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b",
+        "kind": "panel",
+        "selected": "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b",
+        "views": [
+         "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b"
+        ]
+       }
+      ],
+      "id": "split-v1",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d",
+        "kind": "panel",
+        "selected": "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d",
+        "views": [
+         "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d"
+        ]
+       },
+       {
+        "id": "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d",
+        "kind": "panel",
+        "selected": "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d",
+        "views": [
+         "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d"
+        ]
+       }
+      ],
+      "id": "split-v2",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "axis": "x",
+      "children": [
+       {
+        "id": "s-bd935816-4623-4492-9444-ed3e8ff64a3d",
+        "kind": "panel",
+        "selected": "s-bd935816-4623-4492-9444-ed3e8ff64a3d",
+        "views": [
+         "s-bd935816-4623-4492-9444-ed3e8ff64a3d"
+        ]
+       },
+       {
+        "id": "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c",
+        "kind": "panel",
+        "selected": "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c",
+        "views": [
+         "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c"
+        ]
+       }
+      ],
+      "id": "split-v3",
+      "kind": "split",
+      "weights": [
+       0.7093137254901961,
+       0.2906862745098039
+      ]
+     },
+     {
+      "id": "desktop",
+      "kind": "desktop"
+     }
+    ],
+    "id": "split-1ysj062",
+    "kind": "split",
+    "weights": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ]
+   }
+  },
+  "dockSpots": {
+   "s-1488d169-0045-4743-9c4b-89b9e850eca5": {
+    "neighbourLeaves": [
+     "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b",
+      "edge": "left",
+      "share": 0.5495632358526397
+     }
+    }
+   },
+   "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d": {
+    "neighbourLeaves": [
+     "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d",
+      "edge": "right",
+      "share": 0.45043676414736045
+     }
+    }
+   },
+   "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48": {
+    "neighbourLeaves": [
+     "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c",
+      "edge": "top",
+      "share": 0.3333333333333333
+     }
+    }
+   },
+   "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c": {
+    "neighbourLeaves": [
+     "s-bd935816-4623-4492-9444-ed3e8ff64a3d"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-bd935816-4623-4492-9444-ed3e8ff64a3d",
+      "edge": "right",
+      "share": 0.2906862745098039
+     }
+    }
+   },
+   "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b": {
+    "neighbourLeaves": [
+     "s-1488d169-0045-4743-9c4b-89b9e850eca5"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-1488d169-0045-4743-9c4b-89b9e850eca5",
+      "edge": "right",
+      "share": 0.45043676414736045
+     }
+    }
+   },
+   "s-bd935816-4623-4492-9444-ed3e8ff64a3d": {
+    "neighbourLeaves": [
+     "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c",
+      "edge": "left",
+      "share": 0.7093137254901961
+     }
+    }
+   },
+   "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d": {
+    "neighbourLeaves": [
+     "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d"
+    ],
+    "target": {
+     "docked": {
+      "beside": "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d",
+      "edge": "left",
+      "share": 0.5495632358526397
+     }
+    }
+   }
+  },
+  "floatSizes": {
+   "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48": {
+    "h": 495,
+    "w": 858
+   },
+   "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b": {
+    "h": 490,
+    "w": 650
+   },
+   "s-bab3130a-3d73-4860-92fc-d45a1b7d939d": {
+    "h": 420,
+    "w": 683
+   },
+   "s-c5a25e79-3db8-4b66-a88b-27391c4f4a53": {
+    "h": 420,
+    "w": 744
+   },
+   "s-d456e2a0-ed23-4ee1-b039-a45059faa5e3": {
+    "h": 828.0999999999999,
+    "w": 856
+   },
+   "s-de45ed4a-6d25-48b9-ba14-5fb77cf73e9d": {
+    "h": 420,
+    "w": 683
+   }
+  },
+  "framed": "split-9p7cw1",
+  "framedLeaves": [
+   "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d",
+   "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d"
+  ],
+  "framings": {
+   "1": [
+    "s-1488d169-0045-4743-9c4b-89b9e850eca5",
+    "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b"
+   ],
+   "2": [
+    "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d",
+    "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d"
+   ],
+   "3": [
+    "s-bd935816-4623-4492-9444-ed3e8ff64a3d",
+    "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c"
+   ]
+  },
+  "seats": {
+   "s-1488d169-0045-4743-9c4b-89b9e850eca5": {
+    "appName": "Zen",
+    "bundleID": "app.zen-browser.zen",
+    "imported": false,
+    "number": 121,
+    "pid": 1116,
+    "placement": "docked"
+   },
+   "s-4ec39d4f-b2be-4196-a3eb-03867d298d2d": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 4454,
+    "pid": 675,
+    "placement": "docked"
+   },
+   "s-7acddebd-a2e4-4e22-955f-70ef15f5ec48": {
+    "appName": "Zen",
+    "bundleID": "app.zen-browser.zen",
+    "imported": false,
+    "number": 10099,
+    "pid": 1116,
+    "placement": "floating"
+   },
+   "s-7fa2178f-6e8c-4b9a-a37f-86e997d8232c": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 4427,
+    "pid": 675,
+    "placement": "docked"
+   },
+   "s-b01a8fdc-7cc5-4816-8dc1-65e604d7a26b": {
+    "appName": "iTerm2",
+    "bundleID": "com.googlecode.iterm2",
+    "imported": false,
+    "number": 960,
+    "pid": 675,
+    "placement": "docked"
+   },
+   "s-bab3130a-3d73-4860-92fc-d45a1b7d939d": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "h786a17e4eeea64b2",
+    "imported": false,
+    "number": 4451,
+    "pid": 693,
+    "placement": "floating"
+   },
+   "s-bd935816-4623-4492-9444-ed3e8ff64a3d": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "hfcb1c6b3a27e54ab",
+    "imported": false,
+    "number": 914,
+    "pid": 693,
+    "placement": "docked"
+   },
+   "s-c5a25e79-3db8-4b66-a88b-27391c4f4a53": {
+    "appName": "DataGrip",
+    "bundleID": "com.jetbrains.datagrip",
+    "imported": false,
+    "number": 202,
+    "pid": 719,
+    "placement": "floating"
+   },
+   "s-d456e2a0-ed23-4ee1-b039-a45059faa5e3": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "h786a17e4eeea64b2",
+    "imported": false,
+    "number": 8333,
+    "pid": 693,
+    "placement": "floating"
+   },
+   "s-de45ed4a-6d25-48b9-ba14-5fb77cf73e9d": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "hfcb1c6b3a27e54ab",
+    "imported": false,
+    "number": 4424,
+    "pid": 693,
+    "placement": "floating"
+   },
+   "s-e34f2b13-d042-4f8a-8cbf-3ec137cab41d": {
+    "appName": "Google Chrome",
+    "bundleID": "com.google.Chrome",
+    "hint": "h786a17e4eeea64b2",
+    "imported": false,
+    "number": 923,
+    "pid": 693,
+    "placement": "docked"
+   }
+  },
+  "version": 2,
+  "world": "7152C211-2EC9-4096-B560-2A08605B3777|FEA46604-D8E8-4DCA-AE42-CF20D2741FD7"
+ }
+}
